@@ -26,7 +26,7 @@
 <img src="https://github.com/Kotop3ska/Kotop3ska/blob/main/lang.png" alt="Lang" height="50"/>
 
 ### Tools
-<img src="https://github.com/Kotop3ska/Kotop3ska/blob/main/tools.png" alt="Tools" height="115"/>
+<img src="https://github.com/Kotop3ska/Kotop3ska/blob/main/tools.png" alt="Tools" height="180"/>
 
 ### Design
 <img src="https://github.com/Kotop3ska/Kotop3ska/blob/main/design.png" alt="Design" height="50"/>
