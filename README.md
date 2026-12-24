@@ -45,6 +45,21 @@ Web service for rating films by multiple criteria with Kinopoisk API integration
 
 ---
 
+## [Air Quality Data Pipeline](https://github.com/Kotop3ska/air-quality-data-pipeline)
+> *ClickHouse, Apache Airflow, Apache Kafka, Python*
+
+Пайплайн для обработки данных о качестве воздуха в Мадриде.  
+Принимает показания датчиков через Kafka, проверяет их качество и собирает почасовую статистику в ClickHouse. Airflow управляет процессом обработки.
+
+A data pipeline for air quality measurements in Madrid.  
+It ingests sensor readings through Kafka, validates the data, and builds hourly aggregates in ClickHouse. Airflow orchestrates the processing workflow.
+
+<a href="https://github.com/Kotop3ska/air-quality-data-pipeline">
+  <img src="https://github.com/Kotop3ska/Kotop3ska/blob/main/AirQualityIcon.png" alt="Inst Profile" height="200"/>
+</a>
+
+---
+
 ## [Infinity XO](https://github.com/Kotop3ska/TicTacToe)
 > *swift*
 
